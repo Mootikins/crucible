@@ -44,7 +44,7 @@ crucible-oil = { path = "../crucible-oil", default-features = false, features = 
 utoipa = { workspace = true }
 
 # XDG config directories
-dirs = "6"
+dirs = "7"
 
 tokio-tungstenite = { workspace = true }
 futures-util = { workspace = true }
@@ -69,7 +69,7 @@ crucible-core = { path = "../crucible-core", features = ["test-utils"] }
 tokio = { version = "1", features = ["rt-multi-thread", "macros", "test-util"] }
 proptest = "1"
 # `docs_lua_config` sweeps every markdown file under the two docs roots.
-walkdir = "2.5"
+walkdir = "3.0"
 # `docs_lua_config` needs the keys the config types do not claim: nothing in
 # the config tree sets `deny_unknown_fields`, so a documented-but-invented key
 # merges into the store, extracts clean, and the doc looks validated when it
